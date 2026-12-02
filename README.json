@@ -558,7 +558,7 @@
                     "open_issues": 337,
                     "owner": "Stability-AI",
                     "repo": "generative-models",
-                    "stars": 27349,
+                    "stars": 27351,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:05:04.306Z"
@@ -2058,7 +2058,7 @@
                     "open_issues": 23,
                     "owner": "ermongroup",
                     "repo": "SDEdit",
-                    "stars": 1174,
+                    "stars": 1175,
                     "topics": [
                       "controllable-generation",
                       "image-editing",
@@ -2323,7 +2323,7 @@
                     "open_issues": 17,
                     "owner": "yang-song",
                     "repo": "score_sde",
-                    "stars": 1856,
+                    "stars": 1857,
                     "topics": [
                       "controllable-generation",
                       "diffusion-models",
@@ -2397,7 +2397,7 @@
                     "open_issues": 22,
                     "owner": "hojonathanho",
                     "repo": "diffusion",
-                    "stars": 5373,
+                    "stars": 5374,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:05:04.306Z"
@@ -2418,7 +2418,7 @@
                     "open_issues": 9,
                     "owner": "ermongroup",
                     "repo": "ncsnv2",
-                    "stars": 330,
+                    "stars": 331,
                     "topics": [
                       "diffusion-models",
                       "generative-models",
@@ -2445,7 +2445,7 @@
                     "open_issues": 9,
                     "owner": "ermongroup",
                     "repo": "ncsn",
-                    "stars": 798,
+                    "stars": 799,
                     "topics": [
                       "generative-models",
                       "neurips-2019",
@@ -3720,7 +3720,7 @@
                     "open_issues": 122,
                     "owner": "XPixelGroup",
                     "repo": "DiffBIR",
-                    "stars": 4122,
+                    "stars": 4123,
                     "topics": [
                       "image-enhancement",
                       "image-restoration"
@@ -3910,7 +3910,7 @@
                     "open_issues": 108,
                     "owner": "zsyOAOA",
                     "repo": "ResShift",
-                    "stars": 1440,
+                    "stars": 1441,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:05:04.306Z"
@@ -3998,7 +3998,7 @@
                     "open_issues": 93,
                     "owner": "IceClear",
                     "repo": "StableSR",
-                    "stars": 2673,
+                    "stars": 2672,
                     "topics": [
                       "stable-diffusion",
                       "stablesr",
@@ -4420,7 +4420,7 @@
                     "open_issues": 17,
                     "owner": "DPS2022",
                     "repo": "diffusion-posterior-sampling",
-                    "stars": 684,
+                    "stars": 686,
                     "topics": [
                       "diffusion-model",
                       "inverse-problems",
@@ -4620,7 +4620,7 @@
                     "open_issues": 48,
                     "owner": "andreas128",
                     "repo": "RePaint",
-                    "stars": 2278,
+                    "stars": 2279,
                     "topics": [
                       "cvpr2022",
                       "diffusion-models",
@@ -6073,7 +6073,7 @@
                     "open_issues": 13,
                     "owner": "gnobitab",
                     "repo": "InstaFlow",
-                    "stars": 1403,
+                    "stars": 1404,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:05:04.306Z"
@@ -6094,7 +6094,7 @@
                     "open_issues": 21,
                     "owner": "cientgu",
                     "repo": "InstructDiffusion",
-                    "stars": 443,
+                    "stars": 444,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:05:04.306Z"
@@ -6664,7 +6664,7 @@
                     "open_issues": 41,
                     "owner": "omerbt",
                     "repo": "TokenFlow",
-                    "stars": 1710,
+                    "stars": 1711,
                     "topics": [
                       "iclr2024",
                       "stable-diffusion",
@@ -6808,7 +6808,7 @@
                     "open_issues": 337,
                     "owner": "Stability-AI",
                     "repo": "generative-models",
-                    "stars": 27349,
+                    "stars": 27351,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:05:04.306Z"
@@ -7065,7 +7065,7 @@
                     "open_issues": 23,
                     "owner": "ShihaoZhaoZSH",
                     "repo": "Uni-ControlNet",
-                    "stars": 667,
+                    "stars": 668,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:05:04.306Z"
@@ -7257,7 +7257,7 @@
                     "open_issues": 36,
                     "owner": "microsoft",
                     "repo": "i-Code",
-                    "stars": 1695,
+                    "stars": 1696,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:05:04.306Z"
@@ -7436,7 +7436,7 @@
                     "open_issues": 9,
                     "owner": "Anything-of-anything",
                     "repo": "Anything-3D",
-                    "stars": 1641,
+                    "stars": 1640,
                     "topics": [
                       "3d",
                       "computer-vision",
@@ -7512,7 +7512,7 @@
                     "open_issues": 8,
                     "owner": "songweige",
                     "repo": "rich-text-to-image",
-                    "stars": 797,
+                    "stars": 798,
                     "topics": [
                       "computer-vision",
                       "diffusion-models",
@@ -7711,7 +7711,7 @@
                     "open_issues": 8,
                     "owner": "ZGCTroy",
                     "repo": "LayoutDiffusion",
-                    "stars": 334,
+                    "stars": 333,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:05:04.306Z"
@@ -7774,7 +7774,7 @@
                     "open_issues": 4,
                     "owner": "VinAIResearch",
                     "repo": "Anti-DreamBooth",
-                    "stars": 328,
+                    "stars": 329,
                     "topics": [
                       "adversarial-attacks",
                       "dreambooth",
@@ -8022,7 +8022,7 @@
                     "open_issues": 4,
                     "owner": "rohitgandikota",
                     "repo": "erasing",
-                    "stars": 666,
+                    "stars": 667,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:05:04.306Z"
@@ -8219,7 +8219,7 @@
                     "open_issues": 461,
                     "owner": "lllyasviel",
                     "repo": "ControlNet",
-                    "stars": 34159,
+                    "stars": 34162,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:05:04.306Z"
@@ -8407,7 +8407,7 @@
                     "open_issues": 120,
                     "owner": "microsoft",
                     "repo": "LMOps",
-                    "stars": 4480,
+                    "stars": 4481,
                     "topics": [
                       "agi",
                       "gpt",
@@ -8558,7 +8558,7 @@
                     "open_issues": 7,
                     "owner": "ttlmh",
                     "repo": "Diffusion-SDF",
-                    "stars": 211,
+                    "stars": 212,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:05:04.306Z"
@@ -9146,7 +9146,7 @@
                     "open_issues": 3,
                     "owner": "energy-based-model",
                     "repo": "Compositional-Visual-Generation-with-Composable-Diffusion-Models-PyTorch",
-                    "stars": 489,
+                    "stars": 488,
                     "topics": [
                       "compositionality",
                       "diffusion-models",
@@ -9963,7 +9963,7 @@
                     "open_issues": 61,
                     "owner": "cvlab-columbia",
                     "repo": "zero123",
-                    "stars": 3069,
+                    "stars": 3068,
                     "topics": [
                       "image-to-3d",
                       "novel-view-synthesis",
@@ -10256,7 +10256,7 @@
                     "open_issues": 13,
                     "owner": "1zb",
                     "repo": "3DShape2VecSet",
-                    "stars": 562,
+                    "stars": 563,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:05:04.306Z"
@@ -10399,7 +10399,7 @@
                     "open_issues": 7,
                     "owner": "ttlmh",
                     "repo": "Diffusion-SDF",
-                    "stars": 211,
+                    "stars": 212,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:05:04.306Z"
@@ -10903,7 +10903,7 @@
                     "open_issues": 12,
                     "owner": "MadryLab",
                     "repo": "photoguard",
-                    "stars": 1019,
+                    "stars": 1022,
                     "topics": [
                       "adversarial-attacks",
                       "adversarial-examples",
@@ -11840,7 +11840,7 @@
                     "open_issues": 5,
                     "owner": "grip-unina",
                     "repo": "DMimageDetection",
-                    "stars": 241,
+                    "stars": 242,
                     "topics": []
                   },
                   "first_seen": "2026-10-06T10:31:45.922Z"
@@ -12282,7 +12282,7 @@
                     "open_issues": 58,
                     "owner": "haoheliu",
                     "repo": "versatile_audio_super_resolution",
-                    "stars": 2007,
+                    "stars": 2009,
                     "topics": []
                   },
                   "first_seen": "2026-10-06T10:31:45.922Z"
@@ -14133,7 +14133,7 @@
                 "open_issues": 35,
                 "owner": "jannerm",
                 "repo": "diffuser",
-                "stars": 1318,
+                "stars": 1319,
                 "topics": []
               },
               "first_seen": "2026-10-06T10:31:45.922Z"
@@ -14509,7 +14509,7 @@
                 "open_issues": 0,
                 "owner": "utcsilab",
                 "repo": "score-based-channels",
-                "stars": 144,
+                "stars": 145,
                 "topics": [
                   "deep-learning",
                   "physical-layer"
@@ -14548,7 +14548,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:04:10.428Z",
+    "last_updated": "2026-12-02T13:14:08.502Z",
     "original_repository_info": {
       "archived": false,
       "description": " A collection of resources and papers on Diffusion Models",
@@ -14560,7 +14560,7 @@
       "open_issues": 32,
       "owner": "diff-usion",
       "repo": "Awesome-Diffusion-Models",
-      "stars": 12387,
+      "stars": 12386,
       "topics": [
         "artificial-intelligence",
         "diffusion-models",
